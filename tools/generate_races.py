@@ -312,12 +312,12 @@ for slug, name, circuit, loc, cc, tz, date, start, minutes in [
 # ---------------------------------------------------------------------------
 FE_SRC = ["https://www.fiaformulae.com/en/news"]
 for slug, name, circuit, loc, cc, tz, days, start in [
-    ("jeddah", "Jeddah E-Prix", "Jeddah Corniche Circuit", "Dschidda", "SA", "Asia/Riyadh", ["18.12.2026", "19.12.2026"], "20:00"),
+    ("jeddah", "Jeddah E-Prix", "Jeddah Corniche Circuit", "Dschidda", "SA", "Asia/Riyadh", ["16.04.2027", "17.04.2027"], "20:00"),
     ("mexiko", "Mexico City E-Prix", "Autódromo Hermanos Rodríguez", "Mexiko-Stadt", "MX", "America/Mexico_City", ["16.01.2027"], "15:00"),
     ("austin", "Austin E-Prix", "Circuit of the Americas", "Austin", "US", "America/Chicago", ["06.02.2027"], "15:00"),
     ("miami", "Miami E-Prix", "Homestead-Miami Speedway", "Miami", "US", "America/New_York", ["20.02.2027"], "16:00"),
     ("sao-paulo", "São Paulo E-Prix", "Anhembi Sambadrome", "São Paulo", "BR", "America/Sao_Paulo", ["13.03.2027"], "14:00"),
-    ("sanya", "Sanya E-Prix", "Haitang Bay Circuit", "Sanya", "CN", "Asia/Shanghai", ["17.04.2027"], "15:00"),
+    ("sanya", "Sanya E-Prix", "Haitang Bay Circuit", "Sanya", "CN", "Asia/Shanghai", ["03.04.2027"], "15:00"),
     ("monaco", "Monaco E-Prix", "Circuit de Monaco", "Monte Carlo", "MC", "Europe/Monaco", ["01.05.2027", "02.05.2027"], "15:00"),
     ("berlin", "Berlin E-Prix", "Tempelhof Airport Street Circuit", "Berlin", "DE", "Europe/Berlin", ["08.05.2027", "09.05.2027"], "15:00"),
     ("london", "London E-Prix", "Brands Hatch", "Kent", "GB", "Europe/London", ["29.05.2027", "30.05.2027"], "15:00"),

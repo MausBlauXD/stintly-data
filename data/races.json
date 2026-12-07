@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-02T09:06:12Z",
+  "updatedAt": "2026-12-07T05:08:08Z",
   "series": [
     {
       "id": "f1",
@@ -2614,66 +2614,6 @@
         "pt": "Grande Prêmio de Abu Dhabi"
       },
       "locationI18n": null
-    },
-    {
-      "id": "fe-2026-jeddah",
-      "seriesId": "fe",
-      "name": "Jeddah E-Prix",
-      "circuit": "Jeddah Corniche Circuit",
-      "location": "Dschidda",
-      "countryCode": "SA",
-      "sessions": [
-        {
-          "id": "fe-2026-jeddah-race-1",
-          "kind": "race",
-          "name": "Rennen 1",
-          "start": "2026-12-18T17:00:00Z",
-          "durationMinutes": 60,
-          "confirmed": false,
-          "nameI18n": {
-            "en": "Race 1",
-            "fr": "Course 1",
-            "it": "Gara 1",
-            "es": "Carrera 1",
-            "pt": "Corrida 1"
-          }
-        },
-        {
-          "id": "fe-2026-jeddah-race-2",
-          "kind": "race",
-          "name": "Rennen 2",
-          "start": "2026-12-19T17:00:00Z",
-          "durationMinutes": 60,
-          "confirmed": false,
-          "nameI18n": {
-            "en": "Race 2",
-            "fr": "Course 2",
-            "it": "Gara 2",
-            "es": "Carrera 2",
-            "pt": "Corrida 2"
-          }
-        }
-      ],
-      "sources": [
-        "https://www.fiaformulae.com/en/news"
-      ],
-      "note": "Kalender provisorisch, Startzeiten provisorisch",
-      "ticketsUrl": null,
-      "nameI18n": null,
-      "locationI18n": {
-        "en": "Jeddah",
-        "fr": "Djeddah",
-        "it": "Gedda",
-        "es": "Yeda",
-        "pt": "Jidá"
-      },
-      "noteI18n": {
-        "en": "Calendar provisional, start times provisional",
-        "fr": "Calendrier provisoire, horaires provisoires",
-        "it": "Calendario provvisorio, orari provvisori",
-        "es": "Calendario provisional, horas provisionales",
-        "pt": "Calendário provisório, horários provisórios"
-      }
     },
     {
       "id": "dakar-2027-rallye",
@@ -5561,6 +5501,45 @@
       }
     },
     {
+      "id": "fe-2027-sanya",
+      "seriesId": "fe",
+      "name": "Sanya E-Prix",
+      "circuit": "Haitang Bay Circuit",
+      "location": "Sanya",
+      "countryCode": "CN",
+      "sessions": [
+        {
+          "id": "fe-2027-sanya-race-1",
+          "kind": "race",
+          "name": "Rennen",
+          "start": "2027-04-03T07:00:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race",
+            "fr": "Course",
+            "it": "Gara",
+            "es": "Carrera",
+            "pt": "Corrida"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.fiaformulae.com/en/news"
+      ],
+      "note": "Kalender provisorisch, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Calendar provisional, start times provisional",
+        "fr": "Calendrier provisoire, horaires provisoires",
+        "it": "Calendario provvisorio, orari provvisori",
+        "es": "Calendario provisional, horas provisionales",
+        "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
       "id": "wsbk-2027-valencia",
       "seriesId": "wsbk",
       "name": "WorldSBK Valencia",
@@ -6514,6 +6493,66 @@
       }
     },
     {
+      "id": "fe-2027-jeddah",
+      "seriesId": "fe",
+      "name": "Jeddah E-Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Dschidda",
+      "countryCode": "SA",
+      "sessions": [
+        {
+          "id": "fe-2027-jeddah-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-04-16T17:00:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "fe-2027-jeddah-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-04-17T17:00:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.fiaformulae.com/en/news"
+      ],
+      "note": "Kalender provisorisch, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": {
+        "en": "Jeddah",
+        "fr": "Djeddah",
+        "it": "Gedda",
+        "es": "Yeda",
+        "pt": "Jidá"
+      },
+      "noteI18n": {
+        "en": "Calendar provisional, start times provisional",
+        "fr": "Calendrier provisoire, horaires provisoires",
+        "it": "Calendario provvisorio, orari provvisori",
+        "es": "Calendario provisional, horas provisionales",
+        "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
       "id": "nls-2027-nls2",
       "seriesId": "nls",
       "name": "NLS 2",
@@ -6627,45 +6666,6 @@
         "it": "Date ufficiali, orari ancora provvisori",
         "es": "Fechas oficiales, horas aún provisionales",
         "pt": "Datas oficiais, horários ainda provisórios"
-      }
-    },
-    {
-      "id": "fe-2027-sanya",
-      "seriesId": "fe",
-      "name": "Sanya E-Prix",
-      "circuit": "Haitang Bay Circuit",
-      "location": "Sanya",
-      "countryCode": "CN",
-      "sessions": [
-        {
-          "id": "fe-2027-sanya-race-1",
-          "kind": "race",
-          "name": "Rennen",
-          "start": "2027-04-17T07:00:00Z",
-          "durationMinutes": 60,
-          "confirmed": false,
-          "nameI18n": {
-            "en": "Race",
-            "fr": "Course",
-            "it": "Gara",
-            "es": "Carrera",
-            "pt": "Corrida"
-          }
-        }
-      ],
-      "sources": [
-        "https://www.fiaformulae.com/en/news"
-      ],
-      "note": "Kalender provisorisch, Startzeiten provisorisch",
-      "ticketsUrl": null,
-      "nameI18n": null,
-      "locationI18n": null,
-      "noteI18n": {
-        "en": "Calendar provisional, start times provisional",
-        "fr": "Calendrier provisoire, horaires provisoires",
-        "it": "Calendario provvisorio, orari provvisori",
-        "es": "Calendario provisional, horas provisionales",
-        "pt": "Calendário provisório, horários provisórios"
       }
     },
     {
