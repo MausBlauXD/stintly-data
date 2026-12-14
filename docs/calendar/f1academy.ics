@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:f1academy-2026-austin-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261024T143000Z
 DURATION:PT30M
 SUMMARY:F1A · F1 Academy Austin – Rennen 1
@@ -18,7 +18,7 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:f1academy-2026-austin-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261024T181500Z
 DURATION:PT30M
 SUMMARY:F1A · F1 Academy Austin – Rennen 2
@@ -28,7 +28,7 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:f1academy-2026-austin-race-3@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261025T160000Z
 DURATION:PT30M
 SUMMARY:F1A · F1 Academy Austin – Rennen 3
@@ -38,7 +38,7 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:f1academy-2026-las-vegas-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261121T003000Z
 DURATION:PT30M
 SUMMARY:F1A · F1 Academy Las Vegas – Rennen 1
@@ -48,8 +48,148 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:f1academy-2026-las-vegas-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261122T000000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Las Vegas – Rennen 2
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-saudi-arabien-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270320T140000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Dschidda – Rennen 1
+LOCATION:Jeddah Corniche Circuit\, Dschidda
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-saudi-arabien-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270321T123000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Dschidda – Rennen 2
+LOCATION:Jeddah Corniche Circuit\, Dschidda
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-china-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270417T020000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Shanghai – Rennen 1
+LOCATION:Shanghai International Circuit\, Shanghai
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-china-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270418T013000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Shanghai – Rennen 2
+LOCATION:Shanghai International Circuit\, Shanghai
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-kanada-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270522T140000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Montréal – Rennen 1
+LOCATION:Circuit Gilles Villeneuve\, Montréal
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-kanada-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270523T133000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Montréal – Rennen 2
+LOCATION:Circuit Gilles Villeneuve\, Montréal
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-grossbritannien-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270703T083000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Silverstone – Rennen 1
+LOCATION:Silverstone\, Silverstone
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-grossbritannien-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270704T083000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Silverstone – Rennen 2
+LOCATION:Silverstone\, Silverstone
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-ungarn-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270731T073000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Budapest – Rennen 1
+LOCATION:Hungaroring\, Budapest
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-ungarn-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270801T073000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Budapest – Rennen 2
+LOCATION:Hungaroring\, Budapest
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-austin-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271023T143000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Austin – Rennen 1
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-austin-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271024T143000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Austin – Rennen 2
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-las-vegas-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271120T003000Z
+DURATION:PT30M
+SUMMARY:F1A · F1 Academy Las Vegas – Rennen 1
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:f1academy-2027-las-vegas-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271121T000000Z
 DURATION:PT30M
 SUMMARY:F1A · F1 Academy Las Vegas – Rennen 2
 LOCATION:Las Vegas Strip Circuit\, Las Vegas

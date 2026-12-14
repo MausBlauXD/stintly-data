@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T05:08:08Z",
+  "updatedAt": "2026-12-14T05:08:22Z",
   "series": [
     {
       "id": "f1",
@@ -3596,6 +3596,61 @@
       }
     },
     {
+      "id": "supercars-2027-sydney",
+      "seriesId": "supercars",
+      "name": "Sydney SuperSprint",
+      "circuit": "Sydney Motorsport Park",
+      "location": "Sydney",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-sydney-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-02-27T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-sydney-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-02-28T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "supercross-2027-arlington",
       "seriesId": "supercross",
       "name": "Supercross Arlington",
@@ -4003,6 +4058,61 @@
         "it": "Data ufficiale, orario provvisorio",
         "es": "Fecha oficial, hora provisional",
         "pt": "Data oficial, horário provisório"
+      }
+    },
+    {
+      "id": "supercars-2027-symmons-plains",
+      "seriesId": "supercars",
+      "name": "Symmons Plains SuperSprint",
+      "circuit": "Symmons Plains Raceway",
+      "location": "Launceston",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-symmons-plains-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-03-13T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-symmons-plains-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-03-14T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -4845,6 +4955,67 @@
       }
     },
     {
+      "id": "f1academy-2027-saudi-arabien",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Dschidda",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Dschidda",
+      "countryCode": "SA",
+      "sessions": [
+        {
+          "id": "f1academy-2027-saudi-arabien-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-03-20T14:00:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-saudi-arabien-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-03-21T12:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": {
+        "en": "Jeddah",
+        "fr": "Djeddah",
+        "it": "Gedda",
+        "es": "Yeda",
+        "pt": "Jidá"
+      },
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "f2-2027-saudi-arabien",
       "seriesId": "f2",
       "name": "F2 Dschidda",
@@ -5498,6 +5669,61 @@
         "it": "Date secondo il calendario F1, orari provvisori",
         "es": "Fechas según el calendario de F1, horas provisionales",
         "pt": "Datas segundo o calendário da F1, horários provisórios"
+      }
+    },
+    {
+      "id": "supercars-2027-melbourne",
+      "seriesId": "supercars",
+      "name": "Melbourne SuperSprint",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-melbourne-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-04-03T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-melbourne-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-04-04T04:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -6550,6 +6776,61 @@
         "it": "Calendario provvisorio, orari provvisori",
         "es": "Calendario provisional, horas provisionales",
         "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
+      "id": "f1academy-2027-china",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Shanghai",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "countryCode": "CN",
+      "sessions": [
+        {
+          "id": "f1academy-2027-china-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-04-17T02:00:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-china-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-04-18T01:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -8088,6 +8369,61 @@
       }
     },
     {
+      "id": "supercars-2027-christchurch",
+      "seriesId": "supercars",
+      "name": "Christchurch SuperSprint",
+      "circuit": "Ruapuna Raceway",
+      "location": "Christchurch",
+      "countryCode": "NZ",
+      "sessions": [
+        {
+          "id": "supercars-2027-christchurch-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-05-08T02:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-christchurch-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-05-09T02:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "dtm-2027-oschersleben",
       "seriesId": "dtm",
       "name": "DTM Oschersleben",
@@ -8512,6 +8848,61 @@
       }
     },
     {
+      "id": "supercars-2027-taupo",
+      "seriesId": "supercars",
+      "name": "Taupō SuperSprint",
+      "circuit": "Taupō International Motorsport Park",
+      "location": "Taupō",
+      "countryCode": "NZ",
+      "sessions": [
+        {
+          "id": "supercars-2027-taupo-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-05-15T02:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-taupo-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-05-16T02:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "wec-2027-spa",
       "seriesId": "wec",
       "name": "6 Stunden von Spa-Francorchamps",
@@ -8901,6 +9292,67 @@
         "it": "Calendario provvisorio, orari provvisori",
         "es": "Calendario provisional, horas provisionales",
         "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
+      "id": "f1academy-2027-kanada",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Montréal",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montréal",
+      "countryCode": "CA",
+      "sessions": [
+        {
+          "id": "f1academy-2027-kanada-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-05-22T14:00:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-kanada-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-05-23T13:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": {
+        "en": "Montreal",
+        "fr": "Montréal",
+        "it": "Montréal",
+        "es": "Montreal",
+        "pt": "Montreal"
+      },
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -10880,6 +11332,61 @@
       }
     },
     {
+      "id": "supercars-2027-darwin",
+      "seriesId": "supercars",
+      "name": "Darwin Triple Crown",
+      "circuit": "Hidden Valley Raceway",
+      "location": "Darwin",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-darwin-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-06-19T05:00:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-darwin-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-06-20T05:00:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "gtmasters-2027-lausitzring",
       "seriesId": "gtmasters",
       "name": "GT Masters Lausitzring",
@@ -11834,6 +12341,61 @@
       }
     },
     {
+      "id": "f1academy-2027-grossbritannien",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Silverstone",
+      "circuit": "Silverstone",
+      "location": "Silverstone",
+      "countryCode": "GB",
+      "sessions": [
+        {
+          "id": "f1academy-2027-grossbritannien-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-07-03T08:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-grossbritannien-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-07-04T08:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "carreracup-2027-norisring",
       "seriesId": "carreracup",
       "name": "Carrera Cup Norisring",
@@ -12292,6 +12854,61 @@
         "it": "Calendario provvisorio, orari provvisori",
         "es": "Calendario provisional, horas provisionales",
         "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
+      "id": "supercars-2027-townsville",
+      "seriesId": "supercars",
+      "name": "Townsville 500",
+      "circuit": "Reid Park Street Circuit",
+      "location": "Townsville",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-townsville-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-07-10T04:30:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-townsville-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-07-11T04:30:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -13692,6 +14309,61 @@
       }
     },
     {
+      "id": "f1academy-2027-ungarn",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Budapest",
+      "circuit": "Hungaroring",
+      "location": "Budapest",
+      "countryCode": "HU",
+      "sessions": [
+        {
+          "id": "f1academy-2027-ungarn-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-07-31T07:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-ungarn-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-08-01T07:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "gtwc-2027-magny-cours",
       "seriesId": "gtwc",
       "name": "Magny-Cours (Sprint)",
@@ -14061,6 +14733,61 @@
         "it": "Date ufficiali, orari provvisori",
         "es": "Fechas oficiales, horas provisionales",
         "pt": "Datas oficiais, horários provisórios"
+      }
+    },
+    {
+      "id": "supercars-2027-perth",
+      "seriesId": "supercars",
+      "name": "Perth SuperSprint",
+      "circuit": "Wanneroo Raceway",
+      "location": "Perth",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-perth-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-08-07T06:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-perth-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-08-08T06:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -15049,6 +15776,61 @@
         "it": "Calendario provvisorio, orari provvisori",
         "es": "Calendario provisional, horas provisionales",
         "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
+      "id": "supercars-2027-sandown",
+      "seriesId": "supercars",
+      "name": "Sandown 500",
+      "circuit": "Sandown Raceway",
+      "location": "Melbourne",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-sandown-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-08-28T04:30:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-sandown-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-08-29T04:30:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -16357,6 +17139,61 @@
         "it": "Orario provvisorio",
         "es": "Hora provisional",
         "pt": "Horário provisório"
+      }
+    },
+    {
+      "id": "supercars-2027-the-bend",
+      "seriesId": "supercars",
+      "name": "The Bend 500",
+      "circuit": "The Bend Motorsport Park",
+      "location": "Tailem Bend",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-the-bend-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-09-18T05:00:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-the-bend-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-09-19T05:00:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -18378,6 +19215,46 @@
       }
     },
     {
+      "id": "supercars-2027-bathurst",
+      "seriesId": "supercars",
+      "name": "Bathurst 1000",
+      "circuit": "Mount Panorama Circuit",
+      "location": "Bathurst",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-bathurst-race-1",
+          "kind": "race",
+          "name": "Rennen",
+          "start": "2027-10-10T00:00:00Z",
+          "durationMinutes": 360,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race",
+            "fr": "Course",
+            "it": "Gara",
+            "es": "Carrera",
+            "pt": "Corrida"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeit provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start time provisional",
+        "fr": "Date officielle, horaire provisoire",
+        "it": "Data ufficiale, orario provvisorio",
+        "es": "Fecha oficial, hora provisional",
+        "pt": "Data oficial, horário provisório"
+      }
+    },
+    {
       "id": "mxgp-2027-nations",
       "seriesId": "mxgp",
       "name": "Motocross der Nationen",
@@ -18814,6 +19691,61 @@
       }
     },
     {
+      "id": "supercars-2027-gold-coast",
+      "seriesId": "supercars",
+      "name": "Gold Coast 500",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-gold-coast-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-10-23T04:30:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-gold-coast-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-10-24T04:30:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "motogp-2027-malaysia",
       "seriesId": "motogp",
       "name": "Grand Prix von Malaysia",
@@ -18871,6 +19803,61 @@
         "it": "Orari provvisori",
         "es": "Horas provisionales",
         "pt": "Horários provisórios"
+      }
+    },
+    {
+      "id": "f1academy-2027-austin",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Austin",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "countryCode": "US",
+      "sessions": [
+        {
+          "id": "f1academy-2027-austin-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-10-23T14:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-austin-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-10-24T14:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {
@@ -19621,6 +20608,61 @@
       }
     },
     {
+      "id": "supercars-2027-phillip-island",
+      "seriesId": "supercars",
+      "name": "Phillip Island SuperSprint",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "location": "Phillip Island",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-phillip-island-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-11-06T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-phillip-island-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-11-07T03:30:00Z",
+          "durationMinutes": 60,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "wec-2027-bahrain",
       "seriesId": "wec",
       "name": "8 Stunden von Bahrain",
@@ -19979,6 +21021,61 @@
       }
     },
     {
+      "id": "f1academy-2027-las-vegas",
+      "seriesId": "f1academy",
+      "name": "F1 Academy Las Vegas",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Las Vegas",
+      "countryCode": "US",
+      "sessions": [
+        {
+          "id": "f1academy-2027-las-vegas-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-11-20T00:30:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "f1academy-2027-las-vegas-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-11-21T00:00:00Z",
+          "durationMinutes": 30,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/",
+        "https://www.f1academy.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
+      }
+    },
+    {
       "id": "f1-2027-las-vegas",
       "seriesId": "f1",
       "name": "Grosser Preis von Las Vegas",
@@ -20104,6 +21201,61 @@
         "it": "Calendario provvisorio, orari provvisori",
         "es": "Calendario provisional, horas provisionales",
         "pt": "Calendário provisório, horários provisórios"
+      }
+    },
+    {
+      "id": "supercars-2027-adelaide",
+      "seriesId": "supercars",
+      "name": "Adelaide Grand Final",
+      "circuit": "Adelaide Street Circuit",
+      "location": "Adelaide",
+      "countryCode": "AU",
+      "sessions": [
+        {
+          "id": "supercars-2027-adelaide-race-1",
+          "kind": "race",
+          "name": "Rennen 1",
+          "start": "2027-11-27T04:00:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 1",
+            "fr": "Course 1",
+            "it": "Gara 1",
+            "es": "Carrera 1",
+            "pt": "Corrida 1"
+          }
+        },
+        {
+          "id": "supercars-2027-adelaide-race-2",
+          "kind": "race",
+          "name": "Rennen 2",
+          "start": "2027-11-28T04:00:00Z",
+          "durationMinutes": 120,
+          "confirmed": false,
+          "nameI18n": {
+            "en": "Race 2",
+            "fr": "Course 2",
+            "it": "Gara 2",
+            "es": "Carrera 2",
+            "pt": "Corrida 2"
+          }
+        }
+      ],
+      "sources": [
+        "https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events",
+        "https://www.supercars.com"
+      ],
+      "note": "Datum offiziell, Startzeiten provisorisch",
+      "ticketsUrl": null,
+      "nameI18n": null,
+      "locationI18n": null,
+      "noteI18n": {
+        "en": "Date official, start times provisional",
+        "fr": "Date officielle, horaires provisoires",
+        "it": "Data ufficiale, orari provvisori",
+        "es": "Fecha oficial, horas provisionales",
+        "pt": "Data oficial, horários provisórios"
       }
     },
     {

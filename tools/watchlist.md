@@ -8,8 +8,6 @@ Erledigte Punkte löschen, neue offene Punkte ergänzen.
 - **Kevin Estre**: 2026 IMSA GTP (Porsche Penske #6) + Grello am Nürburgring. 2027: IMSA bestätigt, WEC-Hypercar bei Toyota erwartet → bestätigen.
 
 ## Kalender noch nicht veröffentlicht – nachtragen, sobald da
-- F1 Academy 2027
-- Supercars 2027
 - IndyCar 2027, Phase 2 (Markham, Milwaukee, Laguna Seca)
 - Porsche Carrera Cup Deutschland 2027: Datum Monza (International GT Open)
 - ADAC GT4 Germany 2027 (neue Serie im Rahmen des ADAC GT Masters)

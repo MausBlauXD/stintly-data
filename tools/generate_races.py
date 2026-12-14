@@ -400,6 +400,21 @@ event("f1academy", "las-vegas", "F1 Academy Las Vegas", "Las Vegas Strip Circuit
     ("race", "Rennen 2", at(d("21.11.2026"), "16:00"), 30, False),
 ], F1A_SRC, note="Datum offiziell, Startzeiten provisorisch")
 
+F1A_2027_SRC = ["https://www.mclaren.com/racing/formula-1/f1-academy/2026/calendar-announcement-2027/", "https://www.f1academy.com"]
+for _slug, _name, _circ, _loc, _cc, _tz, _r1, _r2, _t1, _t2 in [
+    ("saudi-arabien", "F1 Academy Dschidda", "Jeddah Corniche Circuit", "Dschidda", "SA", "Asia/Riyadh", "20.03.2027", "21.03.2027", "17:00", "15:30"),
+    ("china", "F1 Academy Shanghai", "Shanghai International Circuit", "Shanghai", "CN", "Asia/Shanghai", "17.04.2027", "18.04.2027", "10:00", "09:30"),
+    ("kanada", "F1 Academy Montréal", "Circuit Gilles Villeneuve", "Montréal", "CA", "America/Toronto", "22.05.2027", "23.05.2027", "10:00", "09:30"),
+    ("grossbritannien", "F1 Academy Silverstone", "Silverstone", "Silverstone", "GB", "Europe/London", "03.07.2027", "04.07.2027", "09:30", "09:30"),
+    ("ungarn", "F1 Academy Budapest", "Hungaroring", "Budapest", "HU", "Europe/Budapest", "31.07.2027", "01.08.2027", "09:30", "09:30"),
+    ("austin", "F1 Academy Austin", "Circuit of the Americas", "Austin", "US", "America/Chicago", "23.10.2027", "24.10.2027", "09:30", "09:30"),
+    ("las-vegas", "F1 Academy Las Vegas", "Las Vegas Strip Circuit", "Las Vegas", "US", "America/Los_Angeles", "19.11.2027", "20.11.2027", "16:30", "16:00"),
+]:
+    event("f1academy", _slug, _name, _circ, _loc, _cc, _tz, [
+        ("race", "Rennen 1", at(d(_r1), _t1), 30, False),
+        ("race", "Rennen 2", at(d(_r2), _t2), 30, False),
+    ], F1A_2027_SRC, note="Datum offiziell, Startzeiten provisorisch")
+
 # ---------------------------------------------------------------------------
 # IndyCar 2027 (Phase 1 offiziell; Markham, Milwaukee, Laguna Seca noch ohne Datum)
 # ---------------------------------------------------------------------------
@@ -528,6 +543,30 @@ event("supercars", "adelaide", "Adelaide Grand Final", "Adelaide Street Circuit"
     ("race", "Rennen 1", at(d("28.11.2026"), "14:30"), 120, False),
     ("race", "Rennen 2", at(d("29.11.2026"), "14:30"), 120, False),
 ], SC_SRC, note="Datum offiziell, Startzeiten provisorisch")
+
+SC_2027_SRC = ["https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events", "https://www.supercars.com"]
+for _slug, _name, _circ, _loc, _cc, _tz, _sat, _sun in [
+    ("sydney", "Sydney SuperSprint", "Sydney Motorsport Park", "Sydney", "AU", "Australia/Sydney", "27.02.2027", "28.02.2027"),
+    ("symmons-plains", "Symmons Plains SuperSprint", "Symmons Plains Raceway", "Launceston", "AU", "Australia/Hobart", "13.03.2027", "14.03.2027"),
+    ("melbourne", "Melbourne SuperSprint", "Albert Park Circuit", "Melbourne", "AU", "Australia/Melbourne", "03.04.2027", "04.04.2027"),
+    ("christchurch", "Christchurch SuperSprint", "Ruapuna Raceway", "Christchurch", "NZ", "Pacific/Auckland", "08.05.2027", "09.05.2027"),
+    ("taupo", "Taupō SuperSprint", "Taupō International Motorsport Park", "Taupō", "NZ", "Pacific/Auckland", "15.05.2027", "16.05.2027"),
+    ("darwin", "Darwin Triple Crown", "Hidden Valley Raceway", "Darwin", "AU", "Australia/Darwin", "19.06.2027", "20.06.2027"),
+    ("townsville", "Townsville 500", "Reid Park Street Circuit", "Townsville", "AU", "Australia/Brisbane", "10.07.2027", "11.07.2027"),
+    ("perth", "Perth SuperSprint", "Wanneroo Raceway", "Perth", "AU", "Australia/Perth", "07.08.2027", "08.08.2027"),
+    ("sandown", "Sandown 500", "Sandown Raceway", "Melbourne", "AU", "Australia/Melbourne", "28.08.2027", "29.08.2027"),
+    ("the-bend", "The Bend 500", "The Bend Motorsport Park", "Tailem Bend", "AU", "Australia/Adelaide", "18.09.2027", "19.09.2027"),
+    ("gold-coast", "Gold Coast 500", "Surfers Paradise Street Circuit", "Surfers Paradise", "AU", "Australia/Brisbane", "23.10.2027", "24.10.2027"),
+    ("phillip-island", "Phillip Island SuperSprint", "Phillip Island Grand Prix Circuit", "Phillip Island", "AU", "Australia/Melbourne", "06.11.2027", "07.11.2027"),
+    ("adelaide", "Adelaide Grand Final", "Adelaide Street Circuit", "Adelaide", "AU", "Australia/Adelaide", "27.11.2027", "28.11.2027"),
+]:
+    event("supercars", _slug, _name, _circ, _loc, _cc, _tz, [
+        ("race", "Rennen 1", at(d(_sat), "14:30"), 120 if _slug in ("sandown", "the-bend", "gold-coast", "adelaide", "townsville") else 60, False),
+        ("race", "Rennen 2", at(d(_sun), "14:30"), 120 if _slug in ("sandown", "the-bend", "gold-coast", "adelaide", "townsville") else 60, False),
+    ], SC_2027_SRC, note="Datum offiziell, Startzeiten provisorisch")
+event("supercars", "bathurst", "Bathurst 1000", "Mount Panorama Circuit", "Bathurst", "AU", "Australia/Sydney", [
+    ("race", "Rennen", at(d("10.10.2027"), "11:00"), 360, False),
+], SC_2027_SRC, note="Datum offiziell, Startzeit provisorisch")
 
 # ---------------------------------------------------------------------------
 # NASCAR Cup Series (Zeiten in US-Ostküstenzeit)

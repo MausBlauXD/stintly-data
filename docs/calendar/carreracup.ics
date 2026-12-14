@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:carreracup-2027-imola-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270410T120000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Imola – Rennen 1
@@ -18,7 +18,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-imola-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270411T073000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Imola – Rennen 2
@@ -28,7 +28,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-spielberg-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270424T085000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Spielberg – Rennen 1
@@ -38,7 +38,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-spielberg-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270425T103000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Spielberg – Rennen 2
@@ -48,7 +48,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-norisring-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270703T085000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Norisring – Rennen 1
@@ -58,7 +58,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-norisring-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270704T103000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Norisring – Rennen 2
@@ -68,7 +68,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-zandvoort-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270807T085000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Zandvoort – Rennen 1
@@ -78,7 +78,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-zandvoort-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270808T103000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Zandvoort – Rennen 2
@@ -88,7 +88,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-nuerburgring-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270821T085000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Nürburgring – Rennen 1
@@ -98,7 +98,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-nuerburgring-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270822T103000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Nürburgring – Rennen 2
@@ -108,7 +108,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-sachsenring-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270925T085000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Sachsenring – Rennen 1
@@ -118,7 +118,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-sachsenring-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20270926T103000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Sachsenring – Rennen 2
@@ -128,7 +128,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-hockenheim-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20271009T085000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Finale Hockenheim – Rennen 1
@@ -138,7 +138,7 @@ DESCRIPTION:Startzeit provisorisch\nDaten aus dem DTM- bzw. WEC-Kalender\,
 END:VEVENT
 BEGIN:VEVENT
 UID:carreracup-2027-hockenheim-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20271010T103000Z
 DURATION:PT35M
 SUMMARY:CCD · Carrera Cup Finale Hockenheim – Rennen 2

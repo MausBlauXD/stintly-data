@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:supercars-2026-gold-coast-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261024T043000Z
 DURATION:PT120M
 SUMMARY:SC · Gold Coast 500 – Rennen 1
@@ -18,7 +18,7 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:supercars-2026-gold-coast-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261025T043000Z
 DURATION:PT120M
 SUMMARY:SC · Gold Coast 500 – Rennen 2
@@ -28,7 +28,7 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:supercars-2026-sandown-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261108T003000Z
 DURATION:PT210M
 SUMMARY:SC · Sandown 500 – Rennen
@@ -38,7 +38,7 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeit provisorisc
 END:VEVENT
 BEGIN:VEVENT
 UID:supercars-2026-adelaide-race-1@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261128T040000Z
 DURATION:PT120M
 SUMMARY:SC · Adelaide Grand Final – Rennen 1
@@ -48,8 +48,278 @@ DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
 END:VEVENT
 BEGIN:VEVENT
 UID:supercars-2026-adelaide-race-2@stintly
-DTSTAMP:20261102T090612Z
+DTSTAMP:20261214T050822Z
 DTSTART:20261129T040000Z
+DURATION:PT120M
+SUMMARY:SC · Adelaide Grand Final – Rennen 2
+LOCATION:Adelaide Street Circuit\, Adelaide
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-sydney-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270227T033000Z
+DURATION:PT60M
+SUMMARY:SC · Sydney SuperSprint – Rennen 1
+LOCATION:Sydney Motorsport Park\, Sydney
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-sydney-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270228T033000Z
+DURATION:PT60M
+SUMMARY:SC · Sydney SuperSprint – Rennen 2
+LOCATION:Sydney Motorsport Park\, Sydney
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-symmons-plains-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270313T033000Z
+DURATION:PT60M
+SUMMARY:SC · Symmons Plains SuperSprint – Rennen 1
+LOCATION:Symmons Plains Raceway\, Launceston
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-symmons-plains-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270314T033000Z
+DURATION:PT60M
+SUMMARY:SC · Symmons Plains SuperSprint – Rennen 2
+LOCATION:Symmons Plains Raceway\, Launceston
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-melbourne-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270403T033000Z
+DURATION:PT60M
+SUMMARY:SC · Melbourne SuperSprint – Rennen 1
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-melbourne-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270404T043000Z
+DURATION:PT60M
+SUMMARY:SC · Melbourne SuperSprint – Rennen 2
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-christchurch-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270508T023000Z
+DURATION:PT60M
+SUMMARY:SC · Christchurch SuperSprint – Rennen 1
+LOCATION:Ruapuna Raceway\, Christchurch
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-christchurch-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270509T023000Z
+DURATION:PT60M
+SUMMARY:SC · Christchurch SuperSprint – Rennen 2
+LOCATION:Ruapuna Raceway\, Christchurch
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-taupo-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270515T023000Z
+DURATION:PT60M
+SUMMARY:SC · Taupō SuperSprint – Rennen 1
+LOCATION:Taupō International Motorsport Park\, Taupō
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-taupo-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270516T023000Z
+DURATION:PT60M
+SUMMARY:SC · Taupō SuperSprint – Rennen 2
+LOCATION:Taupō International Motorsport Park\, Taupō
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-darwin-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270619T050000Z
+DURATION:PT60M
+SUMMARY:SC · Darwin Triple Crown – Rennen 1
+LOCATION:Hidden Valley Raceway\, Darwin
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-darwin-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270620T050000Z
+DURATION:PT60M
+SUMMARY:SC · Darwin Triple Crown – Rennen 2
+LOCATION:Hidden Valley Raceway\, Darwin
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-townsville-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270710T043000Z
+DURATION:PT120M
+SUMMARY:SC · Townsville 500 – Rennen 1
+LOCATION:Reid Park Street Circuit\, Townsville
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-townsville-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270711T043000Z
+DURATION:PT120M
+SUMMARY:SC · Townsville 500 – Rennen 2
+LOCATION:Reid Park Street Circuit\, Townsville
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-perth-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270807T063000Z
+DURATION:PT60M
+SUMMARY:SC · Perth SuperSprint – Rennen 1
+LOCATION:Wanneroo Raceway\, Perth
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-perth-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270808T063000Z
+DURATION:PT60M
+SUMMARY:SC · Perth SuperSprint – Rennen 2
+LOCATION:Wanneroo Raceway\, Perth
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-sandown-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270828T043000Z
+DURATION:PT120M
+SUMMARY:SC · Sandown 500 – Rennen 1
+LOCATION:Sandown Raceway\, Melbourne
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-sandown-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270829T043000Z
+DURATION:PT120M
+SUMMARY:SC · Sandown 500 – Rennen 2
+LOCATION:Sandown Raceway\, Melbourne
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-the-bend-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270918T050000Z
+DURATION:PT120M
+SUMMARY:SC · The Bend 500 – Rennen 1
+LOCATION:The Bend Motorsport Park\, Tailem Bend
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-the-bend-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20270919T050000Z
+DURATION:PT120M
+SUMMARY:SC · The Bend 500 – Rennen 2
+LOCATION:The Bend Motorsport Park\, Tailem Bend
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-bathurst-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271010T000000Z
+DURATION:PT360M
+SUMMARY:SC · Bathurst 1000 – Rennen
+LOCATION:Mount Panorama Circuit\, Bathurst
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeit provisorisc
+ h
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-gold-coast-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271023T043000Z
+DURATION:PT120M
+SUMMARY:SC · Gold Coast 500 – Rennen 1
+LOCATION:Surfers Paradise Street Circuit\, Surfers Paradise
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-gold-coast-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271024T043000Z
+DURATION:PT120M
+SUMMARY:SC · Gold Coast 500 – Rennen 2
+LOCATION:Surfers Paradise Street Circuit\, Surfers Paradise
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-phillip-island-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271106T033000Z
+DURATION:PT60M
+SUMMARY:SC · Phillip Island SuperSprint – Rennen 1
+LOCATION:Phillip Island Grand Prix Circuit\, Phillip Island
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-phillip-island-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271107T033000Z
+DURATION:PT60M
+SUMMARY:SC · Phillip Island SuperSprint – Rennen 2
+LOCATION:Phillip Island Grand Prix Circuit\, Phillip Island
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-adelaide-race-1@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271127T040000Z
+DURATION:PT120M
+SUMMARY:SC · Adelaide Grand Final – Rennen 1
+LOCATION:Adelaide Street Circuit\, Adelaide
+DESCRIPTION:Startzeit provisorisch\nDatum offiziell\, Startzeiten provisori
+ sch
+END:VEVENT
+BEGIN:VEVENT
+UID:supercars-2027-adelaide-race-2@stintly
+DTSTAMP:20261214T050822Z
+DTSTART:20271128T040000Z
 DURATION:PT120M
 SUMMARY:SC · Adelaide Grand Final – Rennen 2
 LOCATION:Adelaide Street Circuit\, Adelaide
